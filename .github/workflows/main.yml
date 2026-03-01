@@ -8,6 +8,7 @@ on:
 jobs:
   test:
     name: Test / SDK ${{ matrix.sdk }}
+    permissions: {} # Set top-level permissions to a secure default (read-only for most scopes)
     strategy:
       fail-fast: false
       matrix:
